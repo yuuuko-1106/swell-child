@@ -1,0 +1,37 @@
+@charset "UTF-8";
+/*
+    Template: swell
+    Theme Name: SWELL CHILD
+    Theme URI: https://swell-theme.com/
+    Description: SWELLの子テーマ
+    Version: 1.0.1
+    Author: LOOS WEB STUDIO
+    Author URI: https://loos-web-studio.com/
+
+    License: GNU General Public License
+    License URI: http://www.gnu.org/licenses/gpl.html
+*/
+
+:root {
+	--color_bg: #ffffff!important;
+}
+/****************************
+*　　固定ページ
+*****************************/
+.l-topTitleArea.c-filterLayer::before {
+	background-color: #aaa!important;
+}
+.l-topTitleArea__body{
+	text-shadow: 2px 2px 0 rgb(0 0 0 / 50%);
+}
+.c-pageTitle__subTitle {
+	opacity: 1;
+}
+
+/****************************
+*　　フッター
+*****************************/
+.widget_swell_prof_widget .c-iconList,
+.widget_swell_sns_links .c-iconList {
+	justify-content: left;
+}
